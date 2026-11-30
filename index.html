@@ -13836,7 +13836,7 @@ document.getElementById("findPrev").addEventListener("click", () => {
 document.getElementById("findInput").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); runFind(); } });
 document.getElementById("findInput").addEventListener("search", runFind);
 /* こくうさ: questioning count + trivia (refreshed by the 7:00 daily delivery) */
-const KOKUUSA = { dateLabel: "11月30日（月）", count: 0, detail: "質疑の予定はまだ入っていないよ", trivia: "参議院が「良識の府」と呼ばれるのは、任期が6年と長くて解散もないから。目先の人気に流されず、じっくり審議できるという期待の表れだよ。", session: "第222回臨時国会は開会から57日目、閉会まであと12日だよ。" };
+const KOKUUSA = { dateLabel: "12月1日（火）", count: 4, detail: "10:38 参）外交防衛 山田吉彦\n10:55 参）国土交通 後藤ひとし\n13:00 参）内閣 牛田まゆ\n13:15 参）内閣 江原くみ子", trivia: "衆議院の本会議では今も「起立採決」が行われているよ。賛成の議員が立ち上がって、その数を数えるんだ。", session: "第222回臨時国会は開会から58日目、閉会まであと11日だよ。" };
 function openKokuusa() {
   viewState = { kind: "kokuusa" };
   billBack = null;
