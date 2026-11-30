@@ -13836,7 +13836,7 @@ document.getElementById("findPrev").addEventListener("click", () => {
 document.getElementById("findInput").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); runFind(); } });
 document.getElementById("findInput").addEventListener("search", runFind);
 /* こくうさ: questioning count + trivia (refreshed by the 7:00 daily delivery) */
-const KOKUUSA = { dateLabel: "11月27日（金）", count: 1, detail: "10:35 参）本会議 はが道也", trivia: "質問主意書っていって、国会議員は国会が開いていない間も文書で政府に質問できるよ。政府は原則7日以内に答弁書を出す決まりなんだ。", session: "第222回臨時国会は開会から54日目、閉会まであと15日だよ。" };
+const KOKUUSA = { dateLabel: "11月30日（月）", count: 0, detail: "質疑の予定はまだ入っていないよ", trivia: "参議院が「良識の府」と呼ばれるのは、任期が6年と長くて解散もないから。目先の人気に流されず、じっくり審議できるという期待の表れだよ。", session: "第222回臨時国会は開会から57日目、閉会まであと12日だよ。" };
 function openKokuusa() {
   viewState = { kind: "kokuusa" };
   billBack = null;
