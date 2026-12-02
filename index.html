@@ -14123,7 +14123,7 @@ document.getElementById("findPrev").addEventListener("click", () => {
 document.getElementById("findInput").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); runFind(); } });
 document.getElementById("findInput").addEventListener("search", runFind);
 /* こくうさ: questioning count + trivia (refreshed by the 7:00 daily delivery) */
-const KOKUUSA = { dateLabel: "12月2日（水）", count: 4, detail: "10:35 衆）外務 深作ヘスス\n10:35 参）本会議 山田吉彦\n14:11 参）消費税・支援金 足立康史\n15:10 衆）消費者問題 井戸まさえ", trivia: "議長と副議長は、公平を保つために就任すると所属政党を離れる慣例があるんだって。国会のまとめ役は中立第一なんだ。", session: "第222回臨時国会は開会から59日目、閉会まであと10日だよ。" };
+const KOKUUSA = { dateLabel: "12月3日（木）", count: 10, detail: "10:30 衆）憲法 玉木雄一郎\n10:35 参）経済産業 平戸航太\n10:40 参）農林水産 舟山やすえ\n10:55 衆）震災復興・原子力 岡野純子\n10:55 参）国土交通 後藤ひとし\n11:10 参）国土交通 いそざき哲史\n11:25 衆）憲法 飯泉嘉門\n11:25 衆）震災復興・原子力 おだけかい\n11:35 参）内閣 江原くみ子\n16:25 参）消費税・支援金 竹詰ひとし", trivia: "国会議事堂の庭には、各都道府県から贈られた木が植えられているよ。47都道府県分、全部そろっているんだ。", session: "第222回臨時国会は開会から60日目、閉会まであと9日だよ。" };
 function openKokuusa() {
   viewState = { kind: "kokuusa" };
   billBack = null;
