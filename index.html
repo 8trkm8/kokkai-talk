@@ -14575,7 +14575,7 @@ document.getElementById("findPrev").addEventListener("click", () => {
 document.getElementById("findInput").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); runFind(); } });
 document.getElementById("findInput").addEventListener("search", runFind);
 /* こくうさ: questioning count + trivia (refreshed by the 7:00 daily delivery) */
-const KOKUUSA = { dateLabel: "12月4日（金）", count: 7, detail: "10:00 参）消費税・支援金 田村まみ\n10:26 衆）安全保障 橋本みきひこ\n10:27 衆）文部科学 かわい昭成\n10:42 衆）環境 鍋島せり\n10:56 衆）法務 おだけかい\n11:07 衆）環境 向山好一\n11:16 衆）法務 井戸まさえ", trivia: "うさぎは短い眠りを何度も繰り返すよ。全部合わせると、1日に8時間くらい眠っているんだって。", session: "第222回臨時国会は開会から61日目、閉会まであと8日だよ。" };
+const KOKUUSA = { dateLabel: "12月7日（月）", count: 2, detail: "10:54 参）消費税・支援金 竹詰ひとし\n14:49 参）消費税・支援金 原田ひでかず", trivia: "うさぎの鼻は、起きている間はほとんどずっとヒクヒク動いているよ。止まるのは深く眠っているときくらいなんだ。", session: "第222回臨時国会は開会から64日目、閉会まであと5日だよ。" };
 function openKokuusa() {
   viewState = { kind: "kokuusa" };
   billBack = null;
