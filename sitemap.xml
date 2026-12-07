@@ -2,7 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kokkai-talk.pages.dev/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://kokkai-talk.pages.dev/full/2026-12-07-takezume</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://kokkai-talk.pages.dev/full/2026-12-07-harada</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://kokkai-talk.pages.dev/full/2026-12-04-tamura</loc>
