@@ -15073,7 +15073,7 @@ document.getElementById("findPrev").addEventListener("click", () => {
 document.getElementById("findInput").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); runFind(); } });
 document.getElementById("findInput").addEventListener("search", runFind);
 /* こくうさ: questioning count + trivia (refreshed by the 7:00 daily delivery) */
-const KOKUUSA = { dateLabel: "12月10日（木）", count: 7, detail: "10:35 衆）憲法 飯泉嘉門\n10:36 参）国土交通 堂込麻紀子\n11:05 参）農林水産 かごしま彰宏\n11:10 衆）憲法 玉木雄一郎\n11:20 参）農林水産 舟山やすえ\n13:00 参）内閣 牛田まゆ\n13:36 参）国土交通 後藤ひとし", trivia: "1円玉の重さは、ちょうど1グラムだよ。作られ始めた頃からずっと変わっていないんだって。", session: "第222回臨時国会は開会から67日目、閉会まであと2日だよ。" };
+const KOKUUSA = { dateLabel: "12月11日（金）", count: 3, detail: "10:50 参）本会議 いそざき哲史\n14:17 参）消費税・支援金 上田清司\n15:34 参）消費税・支援金 上田清司", trivia: "今の国会議事堂が完成したのは1936年だよ。資材はできるだけ国産で、と集められたんだって。", session: "第222回臨時国会は開会から68日目、閉会まであと1日だよ。" };
 function openKokuusa() {
   viewState = { kind: "kokuusa" };
   billBack = null;
