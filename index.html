@@ -15198,7 +15198,7 @@ document.getElementById("findPrev").addEventListener("click", () => {
 document.getElementById("findInput").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); runFind(); } });
 document.getElementById("findInput").addEventListener("search", runFind);
 /* こくうさ: questioning count + trivia (refreshed by the 7:00 daily delivery) */
-const KOKUUSA = { dateLabel: "12月11日（金）", count: 3, detail: "10:50 参）本会議 いそざき哲史\n14:17 参）消費税・支援金 上田清司\n15:34 参）消費税・支援金 上田清司", trivia: "今の国会議事堂が完成したのは1936年だよ。資材はできるだけ国産で、と集められたんだって。", session: "第222回臨時国会は開会から68日目、閉会まであと1日だよ。" };
+const KOKUUSA = { dateLabel: "12月14日（月）", count: 1, detail: "13:25 参）本会議 上田清司", trivia: "うさぎの赤ちゃんは、目が閉じたまま生まれてくるよ。目が開くのは、生まれてから10日くらい経ってからなんだ。", session: "第222回臨時国会は開会から71日目、閉会まであと9日だよ。" };
 function openKokuusa() {
   viewState = { kind: "kokuusa" };
   billBack = null;
