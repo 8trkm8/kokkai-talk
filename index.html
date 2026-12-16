@@ -15317,7 +15317,7 @@ document.getElementById("findPrev").addEventListener("click", () => {
 document.getElementById("findInput").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); runFind(); } });
 document.getElementById("findInput").addEventListener("search", runFind);
 /* こくうさ: questioning count + trivia (refreshed by the 7:00 daily delivery) */
-const KOKUUSA = { dateLabel: "12月16日（水）", count: 1, detail: "10:15 参）政治改革に関する 竹詰ひとし", trivia: "参議院議員の定数は248人だよ。選挙区で148人、比例代表で100人が選ばれるんだ。", session: "第222回臨時国会は開会から73日目、閉会まであと7日だよ。" };
+const KOKUUSA = { dateLabel: "12月17日（木）", count: 6, detail: "10:30 参）総務 足立康史\n10:40 参）法務 水野こういち\n10:42 参）外交防衛 山田吉彦\n10:44 参）厚生労働 浜口誠\n14:20 参）政治改革に関する 足立康史\n15:21 参）政治改革に関する 足立康史", trivia: "予算や条約、総理大臣の指名では衆議院の議決が優先されるよ。これを「衆議院の優越」というんだ。", session: "第222回臨時国会は開会から74日目、閉会まであと6日だよ。" };
 function openKokuusa() {
   viewState = { kind: "kokuusa" };
   billBack = null;
