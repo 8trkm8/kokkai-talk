@@ -15588,7 +15588,7 @@ document.getElementById("findPrev").addEventListener("click", () => {
 document.getElementById("findInput").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); runFind(); } });
 document.getElementById("findInput").addEventListener("search", runFind);
 /* こくうさ: questioning count + trivia (refreshed by the 7:00 daily delivery) */
-const KOKUUSA = { dateLabel: "12月18日（金）", count: 6, detail: "09:50 衆）安全保障 橋本みきひこ\n10:14 参）政治改革に関する 原田ひでかず\n10:20 衆）安全保障 福田とおる\n11:06 参）政治改革に関する 竹詰ひとし\n13:52 参）こども・子育て・若者 小林さやか\n14:00 参）災害対策・東日本大震災復興 はが道也", trivia: "法案が国会に出されると、まず委員会でじっくり審査されるよ。本会議で採決されるのは、そのあとなんだ。", session: "第222回臨時国会は開会から75日目、閉会まであと5日だよ。" };
+const KOKUUSA = { dateLabel: "12月21日（月）", count: 0, detail: "質疑の予定はまだ入っていないよ", trivia: "政府が出す法案は「内閣提出法案」、議員が出す法案は「議員立法」と呼ばれるよ。出す人で名前が違うんだ。", session: "第222回臨時国会は開会から78日目、閉会まであと2日だよ。" };
 function openKokuusa() {
   viewState = { kind: "kokuusa" };
   billBack = null;
