@@ -15771,7 +15771,7 @@ document.getElementById("findPrev").addEventListener("click", () => {
 document.getElementById("findInput").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); runFind(); } });
 document.getElementById("findInput").addEventListener("search", runFind);
 /* こくうさ: questioning count + trivia (refreshed by the 7:00 daily delivery) */
-const KOKUUSA = { dateLabel: "12月22日（火）", count: 5, detail: "10:40 参）文教科学 伊藤たかえ\n10:47 参）外交防衛 山田吉彦\n11:00 参）国土交通 堂込麻紀子\n14:00 参）消費者問題 田村まみ\n15:03 参）政治改革に関する 後藤ひとし", trivia: "委員会に呼ばれる専門家は「参考人」というよ。議員ではないけれど、意見を述べて質問に答えるんだ。", session: "第222回臨時国会は開会から79日目、閉会まであと1日だよ。" };
+const KOKUUSA = { dateLabel: "12月23日（水）", count: 2, detail: "9:56 参）政治改革に関する 竹詰ひとし\n10:30 参）文教科学 伊藤たつお", trivia: "国会議事堂の中央広間、天井にはステンドグラスがあるんだって。太陽や月、星が描かれているよ。", session: "第222回臨時国会は開会から80日目、今日が閉会日だよ。" };
 function openKokuusa() {
   viewState = { kind: "kokuusa" };
   billBack = null;
