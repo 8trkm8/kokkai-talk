@@ -15806,7 +15806,7 @@ document.getElementById("findPrev").addEventListener("click", () => {
 document.getElementById("findInput").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); runFind(); } });
 document.getElementById("findInput").addEventListener("search", runFind);
 /* こくうさ: questioning count + trivia (refreshed by the 7:00 daily delivery) */
-const KOKUUSA = { dateLabel: "12月23日（水）", count: 2, detail: "9:56 参）政治改革に関する 竹詰ひとし\n10:30 参）文教科学 伊藤たつお", trivia: "国会議事堂の中央広間、天井にはステンドグラスがあるんだって。太陽や月、星が描かれているよ。", session: "第222回臨時国会は開会から80日目、今日が閉会日だよ。" };
+const KOKUUSA = { dateLabel: "12月24日（木）", count: 0, detail: "第222回臨時国会は閉会したよ。質疑が始まったら、またここで知らせるね", trivia: "通常国会の会期は、1回だけ延長できる決まりなんだって。150日に延長分を足して、審議を続けるよ。", session: "" };
 function openKokuusa() {
   viewState = { kind: "kokuusa" };
   billBack = null;
